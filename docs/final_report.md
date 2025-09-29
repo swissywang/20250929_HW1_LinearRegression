@@ -1,6 +1,6 @@
 # HW1: Simple Linear Regression
 
-**Student Name:** Sandra Lang  
+**Student Name:** Wei-Hsin Lang  
 **Student ID:** 7114026101  
 **Date:** 2025-09-29
 
